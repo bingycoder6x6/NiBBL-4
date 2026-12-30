@@ -12,7 +12,7 @@
 
 </div>
 
-I built NibbleLoop to learn pipelining on a processor small enough to trace by hand. Every register fits in one hex digit. The entire program fits in a single line of hex. When the PC rolls past address `F`, the program runs again.
+I built NiBBL-4 to learn pipelining on a processor small enough to trace by hand. Every register fits in one hex digit. The entire program fits in a single line of hex. When the PC rolls past address `F`, the program runs again.
 
 The current core is single-cycle. It gives me a working reference for checking the pipelined version, down to the register that changes on each rising edge.
 
