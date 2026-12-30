@@ -1,6 +1,6 @@
 <div align="center">
 
-# NibbleLoop
+# NiBBL-4
 
 **4 bits of data. 16 bytes of code. One instruction per clock.**
 
